@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Змейка Алексия</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Красная кнопка в правом верхнем углу -->
+  <a href="https://www.youtube.com/results?search_query=crazy+frog" 
+     target="_blank" 
+     class="crazy-frog-btn" 
+     title="Crazy Frog">
+     🐸
+  </a>
+
+  <!-- Заголовок -->
+  <h1 class="title">Змейка Алексия</h1>
+
+  <!-- Счётчик -->
+  <div class="score">Счёт: <span id="score">0</span> | Уровень: <span id="level">1</span></div>
+
+  <!-- Игровое поле -->
+  <canvas id="game" width="400" height="400"></canvas>
+
+  <!-- Строка "видите код" -->
+  <div class="code-line">
+    Видите код? Введите: <input type="text" id="secretInput" placeholder="....">
+    <button id="secretBtn">ОК</button>
+  </div>
+
+  <!-- Секретный текст (скрыт по умолчанию) -->
+  <div id="secretText" class="secret-text" style="display:none;">
+    Да Серёга, да это мой сайт.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
